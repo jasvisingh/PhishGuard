@@ -1,12 +1,5 @@
 # 🛡️ PhishGuard – Complete Phishing Security & Awareness Hub
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Cybersecurity-Phishing%20Defense-blue?style=for-the-badge](https://img.shields.io/badge/Cybersecurity-Phishing%20Defense-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/SOC-Analysis-red?style=for-the-badge](https://img.shields.io/badge/SOC-Analysis-red?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Security-Awareness-green?style=for-the-badge](https://img.shields.io/badge/Security-Awareness-green?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Learning%20%26%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-Learning%20%26%20Development-orange?style=for-the-badge)" />
-\</p>
-
 ## 📌 About This Repository
 
 Welcome to **PhishGuard**, a comprehensive cybersecurity learning and practical resource repository focused on phishing attacks, phishing detection, email security, social engineering, threat intelligence, SOC investigation, and employee security awareness.
